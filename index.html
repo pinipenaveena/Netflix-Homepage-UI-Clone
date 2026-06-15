@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix Clone</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Google Fonts for modern typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Material Icons for search/bell -->
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav id="navbar" class="navbar">
+        <div class="nav-left">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg" alt="Netflix Logo" class="logo">
+            <ul class="nav-links">
+                <li><a href="#" class="active">Home</a></li>
+                <li><a href="#">TV Shows</a></li>
+                <li><a href="#">Movies</a></li>
+                <li><a href="#">New & Popular</a></li>
+                <li><a href="#">My List</a></li>
+                <li><a href="#">Browse by Languages</a></li>
+            </ul>
+        </div>
+        <div class="nav-right">
+            <span class="material-icons nav-icon">search</span>
+            <span class="nav-text">Children</span>
+            <span class="material-icons nav-icon">notifications</span>
+            <div class="profile-menu">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Netflix-avatar.png" alt="User" class="profile-img">
+                <span class="material-icons arrow-down">arrow_drop_down</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <!-- Add a beautiful background for "Midnight Protocol" or similar sci-fi feel -->
+        <div class="hero-bg" style="background-image: url('https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=2564&auto=format&fit=crop');">
+            <div class="hero-vignette"></div>
+        </div>
+        
+        <div class="hero-content">
+            <div class="n-series">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg" class="n-logo-small" alt="N">
+                <span>S E R I E S</span>
+            </div>
+            <h1 class="hero-title">MIDNIGHT<br>PROTOCOL</h1>
+            <h2 class="hero-subtitle">Top 10 in TV Shows Today</h2>
+            <p class="hero-desc">When a cyber-security expert uncovers a massive global conspiracy, she must race against time to stop a digital apocalypse while being hunted by the very agency she worked for.</p>
+            
+            <div class="hero-buttons">
+                <button class="btn btn-play">
+                    <span class="material-icons">play_arrow</span> Play
+                </button>
+                <button class="btn btn-info">
+                    <span class="material-icons">info_outline</span> More Info
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content / Sliders -->
+    <main class="main-content">
+        <!-- Row 1 -->
+        <div class="slider-row">
+            <h2 class="row-title">Trending Now</h2>
+            <div class="slider-container">
+                <span class="slider-arrow left material-icons">arrow_back_ios</span>
+                <div class="slider" id="slider1">
+                    <!-- Movie Cards (repeated for demonstration) -->
+                    <div class="movie-card"><img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=500&auto=format&fit=crop" alt="Movie"></div>
+                    <div class="movie-card"><img src="https://images.unsplash.com/photo-1626814026160-2237a95fc5a0?w=500&auto=format&fit=crop" alt="Movie"></div>
+                    <div class="movie-card"><img src="https://images.unsplash.com/photo-1535016120720-40c746a6580c?w=500&auto=format&fit=crop" alt="Movie"></div>
+                    <div class="movie-card"><img src="https://images.unsplash.com/photo-1542204165-65bf26472b9b?w=500&auto=format&fit=crop" alt="Movie"></div>
+                    <div class="movie-card"><img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?w=500&auto=format&fit=crop" alt="Movie"></div>
+                    <div class="movie-card"><img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?w=500&auto=format&fit=crop" alt="Movie"></div>
+                    <div class="movie-card"><img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=500&auto=format&fit=crop" alt="Movie"></div>
+                    <div class="movie-card"><img src="https://images.unsplash.com/photo-1505686994434-e3cc5abf1330?w=500&auto=format&fit=crop" alt="Movie"></div>
+                </div>
+                <span class="slider-arrow right material-icons">arrow_forward_ios</span>
+            </div>
+        </div>
+
+        <!-- Row 2 -->
+        <div class="slider-row">
+            <h2 class="row-title">Continue Watching</h2>
+            <div class="slider-container">
+                <span class="slider-arrow left material-icons">arrow_back_ios</span>
+                <div class="slider" id="slider2">
+                    <div class="movie-card"><img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?w=500&auto=format&fit=crop" alt="Movie"></div>
+                    <div class="movie-card"><img src="https://images.unsplash.com/photo-1608889175123-8ee362201f81?w=500&auto=format&fit=crop" alt="Movie"></div>
+                    <div class="movie-card"><img src="https://images.unsplash.com/photo-1509347528160-9a9e33742cdb?w=500&auto=format&fit=crop" alt="Movie"></div>
+                    <div class="movie-card"><img src="https://images.unsplash.com/photo-1616530940355-351fabd9524b?w=500&auto=format&fit=crop" alt="Movie"></div>
+                    <div class="movie-card"><img src="https://images.unsplash.com/photo-1550100136-e092101726f4?w=500&auto=format&fit=crop" alt="Movie"></div>
+                    <div class="movie-card"><img src="https://images.unsplash.com/photo-1574375927938-d5a98e8ffe85?w=500&auto=format&fit=crop" alt="Movie"></div>
+                    <div class="movie-card"><img src="https://images.unsplash.com/photo-1620023348123-e51c8a14358a?w=500&auto=format&fit=crop" alt="Movie"></div>
+                </div>
+                <span class="slider-arrow right material-icons">arrow_forward_ios</span>
+            </div>
+        </div>
+
+        <!-- Row 3 -->
+        <div class="slider-row">
+            <h2 class="row-title">Sci-Fi Movies</h2>
+            <div class="slider-container">
+                <span class="slider-arrow left material-icons">arrow_back_ios</span>
+                <div class="slider" id="slider3">
+                    <div class="movie-card"><img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?w=500&auto=format&fit=crop" alt="Movie"></div>
+                    <div class="movie-card"><img src="https://images.unsplash.com/photo-1614729939124-03290b01afaa?w=500&auto=format&fit=crop" alt="Movie"></div>
+                    <div class="movie-card"><img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=500&auto=format&fit=crop" alt="Movie"></div>
+                    <div class="movie-card"><img src="https://images.unsplash.com/photo-1518365050014-70fe7232897f?w=500&auto=format&fit=crop" alt="Movie"></div>
+                    <div class="movie-card"><img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?w=500&auto=format&fit=crop" alt="Movie"></div>
+                    <div class="movie-card"><img src="https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?w=500&auto=format&fit=crop" alt="Movie"></div>
+                    <div class="movie-card"><img src="https://images.unsplash.com/photo-1502134259450-4d314c5d2311?w=500&auto=format&fit=crop" alt="Movie"></div>
+                </div>
+                <span class="slider-arrow right material-icons">arrow_forward_ios</span>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-icons">
+            <span class="material-icons">facebook</span>
+            <span class="material-icons">photo_camera</span> <!-- Represents Instagram roughly -->
+            <span class="material-icons">smart_display</span> <!-- YouTube -->
+        </div>
+        <ul class="footer-links">
+            <li><a href="#">Audio Description</a></li>
+            <li><a href="#">Help Centre</a></li>
+            <li><a href="#">Gift Cards</a></li>
+            <li><a href="#">Media Centre</a></li>
+            <li><a href="#">Investor Relations</a></li>
+            <li><a href="#">Jobs</a></li>
+            <li><a href="#">Terms of Use</a></li>
+            <li><a href="#">Privacy</a></li>
+            <li><a href="#">Legal Notices</a></li>
+            <li><a href="#">Cookie Preferences</a></li>
+            <li><a href="#">Corporate Information</a></li>
+            <li><a href="#">Contact Us</a></li>
+        </ul>
+        <div class="service-code">Service Code</div>
+        <p class="copyright">&copy; 1997-2023 Netflix, Inc.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
